@@ -1,0 +1,6 @@
+{
+  "name": "Artisan Brew Landing",
+  "description": "A modern, fully responsive landing page for a coffee shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
